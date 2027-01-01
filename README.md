@@ -102,7 +102,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 `feb 2025` ➖ `dec 2026`&nbsp; WEB dev course (mentor) • [VK Education](https://education.vk.company/) • [BMSTU](https://bmstu.ru/)
 
-`oct 2026` ➖ `now`&nbsp; WEB dev internship (mentor) • [VK Education](https://education.vk.company/) • [SPbPU](https://www.spbstu.ru/)
+`oct 2026` ➖ `now`&nbsp; WEB dev internship (mentor) • [VK Education](https://education.vk.company/) • [SPbPU](https://english.spbstu.ru/)
 
 `july 2024` ➖ `now`&nbsp; Frontend dev • ️[VK](https://vk.company/)
 
