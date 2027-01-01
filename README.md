@@ -109,8 +109,8 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 ## ✨ GitHub Stats
 
 <div align="center" style="display: flex;">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=YarikMix&show_icons=true&title_color=007bff&text_color=e7e7e7&icon_color=007bff&bg_color=171c28"  alt=""/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YarikMix&langs_count=10&layout=compact&title_color=007bff&text_color=e7e7e7&icon_color=007bff&bg_color=171c28"  alt=""/>
+  <img height="150em" src="assets/stats/stats.svg"  alt="YarikMix's GitHub statistics"/>
+  <img height="150em" src="assets/stats/top-langs.svg"  alt="YarikMix's most used programming languages"/>
 </div>
 
 ## 🎮🕹️👾 My hobbies
