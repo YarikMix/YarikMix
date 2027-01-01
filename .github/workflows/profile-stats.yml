@@ -1,0 +1,92 @@
+name: Daily profile stats
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-stats-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'YarikMix/YarikMix' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+
+      - name: Prepare temporary output
+        shell: bash
+        run: mkdir -p "$RUNNER_TEMP/profile-stats"
+
+      - name: Generate stats
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
+        with:
+          core_version: 2.3.1
+          fail_on_error: true
+          card: stats
+          path: ${{ runner.temp }}/profile-stats/stats.svg
+          options: username=${{ github.repository_owner }}&show_icons=true&title_color=007bff&text_color=e7e7e7&icon_color=007bff&bg_color=171c28
+          token: ${{ github.token }}
+
+      - name: Generate top languages
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
+        with:
+          core_version: 2.3.1
+          fail_on_error: true
+          card: top-langs
+          path: ${{ runner.temp }}/profile-stats/top-langs.svg
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=10&title_color=007bff&text_color=e7e7e7&icon_color=007bff&bg_color=171c28
+          token: ${{ github.token }}
+
+      - name: Validate and publish cards
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          import re
+          import shutil
+          import xml.etree.ElementTree as ET
+
+          source = Path(os.environ['RUNNER_TEMP']) / 'profile-stats'
+          for name, test_id in [('stats.svg', 'stars'), ('top-langs.svg', 'lang-name')]:
+              path = source / name
+              root = ET.parse(path).getroot()
+              if root.tag != '{http://www.w3.org/2000/svg}svg':
+                  raise ValueError(f'{name}: expected SVG')
+              text = ' '.join(root.itertext())
+              if re.search(r'something went wrong|could not fetch|error|please try again', text, re.I):
+                  raise ValueError(f'{name}: error card')
+              values = [''.join(node.itertext()).strip() for node in root.iter()
+                        if node.get('data-testid') == test_id]
+              if not values or not any(re.search(r'\d', value) for value in values):
+                  raise ValueError(f'{name}: missing card data')
+          target = Path('assets/stats')
+          target.mkdir(parents=True, exist_ok=True)
+          for name in ['stats.svg', 'top-langs.svg']:
+              shutil.copyfile(source / name, target / name)
+          PY
+          git add -- assets/stats/stats.svg assets/stats/top-langs.svg
+          if git diff --cached --quiet -- assets/stats/stats.svg assets/stats/top-langs.svg; then
+            echo 'Cards unchanged'
+            exit 0
+          else
+            status=$?
+            if [ "$status" -ne 1 ]; then
+              exit "$status"
+            fi
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: update profile stats' -- assets/stats/stats.svg assets/stats/top-langs.svg
+          git push origin HEAD:main
