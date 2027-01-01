@@ -18,14 +18,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 ## 💻 Skills and Tools
 
-<img src="assets/skills/ts.svg" width="36" height="36" alt="TypeScript">
-<img src="assets/skills/js.svg" width="36" height="36" alt="JavaScript">
-<img src="assets/skills/react.svg" width="36" height="36" alt="React">
-<img src="assets/skills/redux.svg" width="36" height="36" alt="Redux">
-<img src="assets/skills/reactquery.svg" width="36" height="36" alt="React Query">
-<img src="assets/skills/vite.svg" width="36" height="36" alt="Vite">
-<img src="assets/skills/vitest.svg" width="36" height="36" alt="Vitest">
-<img src="assets/skills/storybook.svg" width="36" height="36" alt="Storybook">
+<img src="assets/skills/ts.svg" width="36" height="36" alt="TypeScript"> <img src="assets/skills/js.svg" width="36" height="36" alt="JavaScript"> <img src="assets/skills/react.svg" width="36" height="36" alt="React"> <img src="assets/skills/redux.svg" width="36" height="36" alt="Redux"> <img src="assets/skills/reactquery.svg" width="36" height="36" alt="React Query"> <img src="assets/skills/vite.svg" width="36" height="36" alt="Vite"> <img src="assets/skills/vitest.svg" width="36" height="36" alt="Vitest"> <img src="assets/skills/storybook.svg" width="36" height="36" alt="Storybook">
 
 <details>
 <summary><strong>Frontend</strong></summary>
