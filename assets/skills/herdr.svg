@@ -1,3 +1,4 @@
+<!-- Изменения YarikMix в логотипе Herdr: размер уменьшен до 48×48, углы фона скруглены -->
 <svg role="img" aria-label="Herdr logo" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid meet">
   <rect width="512" height="512" rx="117" fill="#d9dad8"/>
   <g fill="#303438" transform="translate(0 512) scale(.1 -.1)" stroke="none">
