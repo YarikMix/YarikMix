@@ -168,10 +168,22 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 ---
 
 **Currently focused on**<br>
-Next.js · Zustand · MobX · Terraform · Grafana · Prometheus · Alertmanager
+<kbd><img src="assets/skills/next.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Next.js</kbd>
+<kbd><img src="assets/skills/zustand.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zustand</kbd>
+<kbd><img src="assets/skills/mobx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;MobX</kbd>
+<kbd><img src="assets/skills/terraform.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Terraform</kbd>
+<kbd><img src="assets/skills/grafana.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Grafana</kbd>
+<kbd><img src="assets/skills/prometheus.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Prometheus</kbd>
+<kbd><img src="assets/skills/alertmanager.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Alertmanager</kbd>
 
 **Learning next**<br>
-Vue · Nuxt · Playwright · Electron · Svelte · Go · Kubernetes
+<kbd><img src="assets/skills/vue.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vue</kbd>
+<kbd><img src="assets/skills/nuxt.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Nuxt</kbd>
+<kbd><img src="assets/skills/playwright.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Playwright</kbd>
+<kbd><img src="assets/skills/electron.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Electron</kbd>
+<kbd><img src="assets/skills/svelte.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Svelte</kbd>
+<kbd><img src="assets/skills/go.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Go</kbd>
+<kbd><img src="assets/skills/kubernetes.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Kubernetes</kbd>
 
 ## 📝 Projects
 
