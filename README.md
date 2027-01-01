@@ -18,71 +18,151 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 ## 💻 Skills and Tools
 
-### Frontend
+<img src="assets/skills/ts.svg" width="36" height="36" alt="TypeScript"> &nbsp; <img src="assets/skills/js.svg" width="36" height="36" alt="JavaScript"> &nbsp; <img src="assets/skills/react.svg" width="36" height="36" alt="React"> &nbsp; <img src="assets/skills/redux.svg" width="36" height="36" alt="Redux"> &nbsp; <img src="assets/skills/reactquery.svg" width="36" height="36" alt="React Query"> &nbsp; <img src="assets/skills/vite.svg" width="36" height="36" alt="Vite"> &nbsp; <img src="assets/skills/vitest.svg" width="36" height="36" alt="Vitest"> &nbsp; <img src="assets/skills/storybook.svg" width="36" height="36" alt="Storybook">
 
-![HTML](assets/skills/html.svg)&nbsp; ![CSS](assets/skills/css.svg)&nbsp; ![JavaScript](assets/skills/js.svg)&nbsp; ![TypeScript](assets/skills/ts.svg)&nbsp; ![React](assets/skills/react.svg)
+<details>
+<summary><strong>Frontend</strong></summary>
 
-![Sass](assets/skills/sass.svg)&nbsp; ![Bootstrap](assets/skills/bootstrap.svg)&nbsp; ![Material UI](assets/skills/materialui.svg)&nbsp; ![Tailwind CSS](assets/skills/tailwind.svg)&nbsp; ![styled-components](assets/skills/styledcomponents.svg)
+**Languages & markup**<br>
+<kbd><img src="assets/skills/html.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;HTML</kbd>
+<kbd><img src="assets/skills/css.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;CSS</kbd>
+<kbd><img src="assets/skills/js.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;JavaScript</kbd>
+<kbd><img src="assets/skills/ts.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 
-![Redux](assets/skills/redux.svg)&nbsp; ![React Query](assets/skills/reactquery.svg)&nbsp; ![TanStack](assets/skills/tanstack.svg)
+**UI & styling**<br>
+<kbd><img src="assets/skills/react.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;React</kbd>
+<kbd><img src="assets/skills/sass.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Sass</kbd>
+<kbd><img src="assets/skills/bootstrap.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bootstrap</kbd>
+<kbd><img src="assets/skills/materialui.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Material&nbsp;UI</kbd>
+<kbd><img src="assets/skills/tailwind.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Tailwind&nbsp;CSS</kbd>
+<kbd><img src="assets/skills/styledcomponents.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;styled-components</kbd>
+<kbd><img src="assets/skills/storybook.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Storybook</kbd>
 
-![webpack](assets/skills/webpack.svg)&nbsp; ![Vite](assets/skills/vite.svg)&nbsp; ![Babel](assets/skills/babel.svg)&nbsp; ![Rollup](assets/skills/rollupjs.svg)&nbsp; ![tsdown](assets/skills/tsdown.svg)
+**State & data**<br>
+<kbd><img src="assets/skills/redux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Redux</kbd>
+<kbd><img src="assets/skills/reactquery.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;React&nbsp;Query</kbd>
+<kbd><img src="assets/skills/tanstack.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;TanStack</kbd>
 
-![Jest](assets/skills/jest.svg)&nbsp; ![Selenium](assets/skills/selenium.svg)&nbsp; ![Testing Library](assets/skills/testinglibrary.svg)&nbsp; ![Vitest](assets/skills/vitest.svg)&nbsp; ![Cypress](assets/skills/cypress.svg)
+</details>
 
-![ESLint](assets/skills/eslint.svg)&nbsp; ![Prettier](assets/skills/prettier.svg)&nbsp; ![Stylelint](assets/skills/stylelint.svg)
+<details>
+<summary><strong>Backend &amp; Data</strong></summary>
 
-![npm](assets/skills/npm.svg)&nbsp; ![Yarn](assets/skills/yarn.svg)&nbsp; ![Bun](assets/skills/bun.svg)
+**Runtime & frameworks**<br>
+<kbd><img src="assets/skills/nodejs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Node.js</kbd>
+<kbd><img src="assets/skills/express.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Express</kbd>
+<kbd><img src="assets/skills/hono.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Hono</kbd>
+<kbd><img src="assets/skills/nestjs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;NestJS</kbd>
+<kbd><img src="assets/skills/django.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Django</kbd>
+<kbd><img src="assets/skills/djangorestframework.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Django&nbsp;REST&nbsp;framework</kbd>
 
-![Storybook](assets/skills/storybook.svg)
+**Databases & cache**<br>
+<kbd><img src="assets/skills/postgres.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd>
+<kbd><img src="assets/skills/mysql.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;MySQL</kbd>
+<kbd><img src="assets/skills/redis.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Redis</kbd>
+<kbd><img src="assets/skills/mongodb.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;MongoDB</kbd>
 
-### Backend
-![Node.js](assets/skills/nodejs.svg)&nbsp; ![Express](assets/skills/express.svg)&nbsp; ![Hono](assets/skills/hono.svg)&nbsp; ![NestJS](assets/skills/nestjs.svg)
+</details>
 
-![Django REST framework](assets/skills/djangorestframework.svg)&nbsp; ![Django](assets/skills/django.svg)
+<details>
+<summary><strong>Mobile &amp; Desktop</strong></summary>
 
-### Mobile
-![React Native](assets/skills/reactnative.svg)
+**Mobile**<br>
+<kbd><img src="assets/skills/reactnative.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;React&nbsp;Native</kbd>
 
-### Desktop
-![Tauri](assets/skills/tauri.svg)&nbsp; ![Electron](assets/skills/electron.svg)&nbsp; ![C#](assets/skills/cs.svg)
+**Desktop**<br>
+<kbd><img src="assets/skills/tauri.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Tauri</kbd>
+<kbd><img src="assets/skills/electron.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Electron</kbd>
+<kbd><img src="assets/skills/cs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;C#</kbd>
 
-### Database
-![PostgreSQL](assets/skills/postgres.svg)&nbsp; ![MySQL](assets/skills/mysql.svg)&nbsp; ![Redis](assets/skills/redis.svg)&nbsp; ![MongoDB](assets/skills/mongodb.svg)
+</details>
 
-### DevOps
-![Ubuntu](assets/skills/ubuntu.svg)&nbsp; ![Docker](assets/skills/docker.svg)&nbsp; ![NGINX](assets/skills/nginx.svg)&nbsp; ![GitHub Actions](assets/skills/githubactions.svg)&nbsp; ![Sentry](assets/skills/sentry.svg)&nbsp; ![Ansible](assets/skills/ansible.svg)
+<details>
+<summary><strong>Build &amp; Testing</strong></summary>
 
-### Tools
-![GitHub](assets/skills/github.svg)&nbsp; ![GitLab](assets/skills/gitlab.svg)&nbsp; ![Linux](assets/skills/linux.svg)&nbsp; ![Bash](assets/skills/bash.svg)
+**Build**<br>
+<kbd><img src="assets/skills/webpack.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;webpack</kbd>
+<kbd><img src="assets/skills/vite.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vite</kbd>
+<kbd><img src="assets/skills/babel.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Babel</kbd>
+<kbd><img src="assets/skills/rollupjs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Rollup</kbd>
+<kbd><img src="assets/skills/tsdown.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;tsdown</kbd>
 
-![Git](assets/skills/git.svg)&nbsp; ![Postman](assets/skills/postman.svg)&nbsp; ![Figma](assets/skills/figma.svg)&nbsp; ![WebStorm](assets/skills/webstorm.svg)
+**Packages & runtime**<br>
+<kbd><img src="assets/skills/npm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;npm</kbd>
+<kbd><img src="assets/skills/yarn.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Yarn</kbd>
+<kbd><img src="assets/skills/bun.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bun</kbd>
 
-## 🎯 Currently focused on
+**Testing**<br>
+<kbd><img src="assets/skills/jest.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Jest</kbd>
+<kbd><img src="assets/skills/selenium.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Selenium</kbd>
+<kbd><img src="assets/skills/testinglibrary.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Testing&nbsp;Library</kbd>
+<kbd><img src="assets/skills/vitest.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vitest</kbd>
+<kbd><img src="assets/skills/cypress.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Cypress</kbd>
 
-![Next.js](assets/skills/next.svg)
+**Code quality**<br>
+<kbd><img src="assets/skills/eslint.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;ESLint</kbd>
+<kbd><img src="assets/skills/prettier.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Prettier</kbd>
+<kbd><img src="assets/skills/stylelint.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Stylelint</kbd>
 
-![Zustand](assets/skills/zustand.svg "Zustand")&nbsp; ![MobX](assets/skills/mobx.svg "MobX")
+</details>
 
-![Terraform](assets/skills/terraform.svg)&nbsp; ![Grafana](assets/skills/grafana.svg)&nbsp; ![Prometheus](assets/skills/prometheus.svg)&nbsp; ![Alertmanager](assets/skills/alertmanager.svg)
+<details>
+<summary><strong>DevOps</strong></summary>
 
-## 📖 Learning Next
+**Infrastructure**<br>
+<kbd><img src="assets/skills/ubuntu.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ubuntu</kbd>
+<kbd><img src="assets/skills/docker.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Docker</kbd>
+<kbd><img src="assets/skills/nginx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;NGINX</kbd>
+<kbd><img src="assets/skills/ansible.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ansible</kbd>
 
-### Frontend
+**CI/CD**<br>
+<kbd><img src="assets/skills/githubactions.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitHub&nbsp;Actions</kbd>
 
-![Vue](assets/skills/vue.svg)&nbsp; ![Nuxt](assets/skills/nuxt.svg)
+**Error tracking**<br>
+<kbd><img src="assets/skills/sentry.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Sentry</kbd>
 
-![Playwright](assets/skills/playwright.svg)
+</details>
 
-![Electron](assets/skills/electron.svg)&nbsp; ![Svelte](assets/skills/svelte.svg)
+<details>
+<summary><strong>AI</strong></summary>
 
-### Backend
+**Agent Harness**<br>
+<kbd><img src="assets/skills/claudecode.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Claude&nbsp;Code</kbd>
+<kbd><img src="assets/skills/codex.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Codex</kbd>
+<kbd><img src="assets/skills/omp.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;OMP</kbd>
 
-![Go](assets/skills/go.svg)
+**ADE**<br>
+<kbd><img src="assets/skills/herdr.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Herdr</kbd>
+<kbd><img src="assets/skills/orca.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Orca</kbd>
 
-### DevOps
+</details>
 
-![Kubernetes](assets/skills/kubernetes.svg)
+<details>
+<summary><strong>Developer Tools</strong></summary>
+
+**Version control**<br>
+<kbd><img src="assets/skills/git.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Git</kbd>
+<kbd><img src="assets/skills/github.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitHub</kbd>
+<kbd><img src="assets/skills/gitlab.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitLab</kbd>
+
+**Environment**<br>
+<kbd><img src="assets/skills/linux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Linux</kbd>
+<kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
+<kbd><img src="assets/skills/webstorm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;WebStorm</kbd>
+
+**Design & API**<br>
+<kbd><img src="assets/skills/figma.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Figma</kbd>
+<kbd><img src="assets/skills/postman.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Postman</kbd>
+
+</details>
+
+---
+
+**Currently focused on**<br>
+Next.js · Zustand · MobX · Terraform · Grafana · Prometheus · Alertmanager
+
+**Learning next**<br>
+Vue · Nuxt · Playwright · Electron · Svelte · Go · Kubernetes
 
 ## 📝 Projects
 
@@ -100,11 +180,11 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 `oct 2023` ➖ `june 2025`&nbsp; WEB dev course •  ️[VK Education](https://education.vk.company/)
 
+`july 2024` ➖ `now`&nbsp; Frontend dev • ️[VK](https://vk.company/)
+
 `feb 2025` ➖ `dec 2026`&nbsp; WEB dev course (mentor) • [VK Education](https://education.vk.company/) • [BMSTU](https://bmstu.ru/)
 
 `oct 2026` ➖ `now`&nbsp; WEB dev internship (mentor) • [VK Education](https://education.vk.company/) • [SPbPU](https://english.spbstu.ru/)
-
-`july 2024` ➖ `now`&nbsp; Frontend dev • ️[VK](https://vk.company/)
 
 ## ✨ GitHub Stats
 
