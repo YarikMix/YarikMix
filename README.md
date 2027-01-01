@@ -179,34 +179,12 @@ Vue · Nuxt · Playwright · Electron · Svelte · Go · Kubernetes
   <a href="https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs"><img src="assets/projects/younote.svg" width="808" alt="YouNote — Write and share notes with your team · Frontend developer on a team of four (TypeScript, ScReact, Sass)"></a>
 </p>
 
-<p align="center"><a href="https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs">YouNote source</a> · <a href="https://www.figma.com/design/34KaYrmEwdC9vuisY3BoID/YouNote?node-id=0%3A1">Design</a></p>
-
 <p align="center">
   <a href="https://github.com/YarikMix/Purify"><img src="assets/projects/purify.svg" alt="Purify — A browser extension that filters aggressive content on web pages (React, TypeScript, Manifest V3)"></a>
   <a href="https://github.com/YarikMix/university"><img src="assets/projects/university.svg" alt="Electronic University — Build class schedules for BMSTU groups and review proposed classes (React Query, Django REST, PostgreSQL)"></a>
   <a href="https://github.com/YarikMix/life-moments"><img src="assets/projects/life-moments.svg" alt="Life Moments — Share posts in a social feed and explore other people’s profiles (React, Redux Saga, Django REST)"></a>
   <a href="https://github.com/YarikMix/agency"><img src="assets/projects/agency.svg" alt="Real Estate Agency — Browse property listings, filter by room count and track real estate deals (React, Redux Toolkit, PostgreSQL)"></a>
 </p>
-
-<details>
-<summary><strong>Project screenshots</strong></summary>
-<br>
-
-**[Electronic University](https://github.com/YarikMix/university)**
-
-![Electronic University home page](assets/projects/university.jpg)
-
-**[Life Moments](https://github.com/YarikMix/life-moments)**
-
-![Life Moments feed with posts and recommendations](assets/projects/life-moments.jpg)
-
-**[Real Estate Agency](https://github.com/YarikMix/agency)**
-
-![Real Estate Agency catalog with room filters](assets/projects/agency.jpg)
-
-</details>
-
-[View all repositories](https://github.com/YarikMix?tab=repositories)
 
 ## 📝👨‍🎓&nbsp;Education
 
