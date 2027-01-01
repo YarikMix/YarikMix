@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="172" viewBox="0 0 400 172" font-family="Arial, Helvetica, sans-serif">
+  <title>Purify</title>
+  <rect width="400" height="172" rx="14" fill="#1f222e"/>
+  <text x="20" y="38" font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#f8d866">02</text>
+  <text x="54" y="39" font-size="22" font-weight="700" fill="#ff7995">Purify</text>
+  <g transform="translate(348 15)" fill="none" stroke="#80b7ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M16 3 27 7v8c0 6-5 11-11 14C10 26 5 21 5 15V7zM11 16l3 3 7-7"/></g>
+  <g fill="#d6dbea" font-size="17">
+    <text x="20" y="76">A browser extension that filters</text>
+    <text x="20" y="100">aggressive content on web pages</text>
+  </g>
+  <g transform="translate(20 124)"><rect width="63" height="28" rx="7" fill="#2a3042"/><text x="31.5" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">React</text></g>
+  <g transform="translate(91 124)"><rect width="106" height="28" rx="7" fill="#2a3042"/><text x="53" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">TypeScript</text></g>
+  <g transform="translate(205 124)"><rect width="115" height="28" rx="7" fill="#2a3042"/><text x="57.5" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">Manifest V3</text></g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="184" font-family="Arial, Helvetica, sans-serif">
+  <title>YouNote</title>
+  <rect width="100%" height="184" rx="14" fill="#1f222e"/>
+  <style>@media (max-width: 790px) { #illustration { display: none } }</style>
+  <g id="illustration">
+    <g fill="none" stroke="#38425b" stroke-width="1.5">
+      <circle cx="677" cy="93" r="113"/><circle cx="677" cy="93" r="91"/>
+      <rect x="596" y="43" width="143" height="103" rx="10" transform="rotate(-11 667 94)" fill="#262e43"/>
+      <rect x="611" y="37" width="143" height="103" rx="10" fill="#303a54" stroke="#627398"/>
+      <path d="M611 61h143" stroke="#627398"/>
+      <path d="M630 80h69M630 97h100M630 114h85" stroke="#a8b9dd" stroke-width="5" stroke-linecap="round"/>
+      <path d="M630 80h42" stroke="#ff7995" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <circle cx="625" cy="49" r="3" fill="#ff7995"/><circle cx="636" cy="49" r="3" fill="#f5c564"/><circle cx="647" cy="49" r="3" fill="#64d9c0"/>
+    <g transform="translate(720 99) rotate(34)"><rect width="14" height="58" rx="3" fill="#ffca70"/><path d="M0 58h14L7 72z" fill="#ffe5be"/><path d="M4 66h6l-3 6z" fill="#131b29"/><path d="M0 8h14" stroke="#1f222e" stroke-width="3"/></g>
+  </g>
+  <svg width="100%" height="184" viewBox="0 0 400 184" preserveAspectRatio="xMinYMid meet">
+    <text x="20" y="41" font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#f8d866">01</text>
+    <text x="54" y="42" font-size="27" font-weight="700" fill="#ff7995">YouNote</text>
+    <rect x="198" y="20" width="95" height="26" rx="13" fill="#463942"/><text x="245" y="38" text-anchor="middle" font-size="12" letter-spacing="1" font-weight="bold" fill="#ffcf7f">FEATURED</text>
+    <g fill="#d6dbea" font-size="18">
+      <text x="20" y="80">Write and share notes with your team</text>
+      <text x="20" y="106">Frontend developer on a team of four</text>
+    </g>
+    <g transform="translate(20 133)"><rect width="106" height="28" rx="7" fill="#2a3042"/><text x="53" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">TypeScript</text></g>
+    <g transform="translate(134 133)"><rect width="81" height="28" rx="7" fill="#2a3042"/><text x="40.5" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">ScReact</text></g>
+    <g transform="translate(223 133)"><rect width="55" height="28" rx="7" fill="#2a3042"/><text x="27.5" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">Sass</text></g>
+  </svg>
+</svg>

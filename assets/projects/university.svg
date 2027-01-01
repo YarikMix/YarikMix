@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="172" viewBox="0 0 400 172" font-family="Arial, Helvetica, sans-serif">
+  <title>Electronic University</title>
+  <rect width="400" height="172" rx="14" fill="#1f222e"/>
+  <text x="20" y="38" font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#f8d866">03</text>
+  <text x="54" y="39" font-size="22" font-weight="700" fill="#ff7995">Electronic University</text>
+  <g transform="translate(348 15)" fill="none" stroke="#ac99ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M2 12 16 5l14 7-14 7zM7 15v8q9 6 18 0v-8M29 13v9"/></g>
+  <g fill="#d6dbea" font-size="17">
+    <text x="20" y="76">Build class schedules for BMSTU groups</text>
+    <text x="20" y="100">and review proposed classes</text>
+  </g>
+  <g transform="translate(20 124)"><rect width="115" height="28" rx="7" fill="#2a3042"/><text x="57.5" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">React Query</text></g>
+  <g transform="translate(143 124)"><rect width="115" height="28" rx="7" fill="#2a3042"/><text x="57.5" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">Django REST</text></g>
+  <g transform="translate(266 124)"><rect width="106" height="28" rx="7" fill="#2a3042"/><text x="53" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">PostgreSQL</text></g>
+</svg>

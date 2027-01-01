@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="172" viewBox="0 0 400 172" font-family="Arial, Helvetica, sans-serif">
+  <title>Life Moments</title>
+  <rect width="400" height="172" rx="14" fill="#1f222e"/>
+  <text x="20" y="38" font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#f8d866">04</text>
+  <text x="54" y="39" font-size="22" font-weight="700" fill="#ff7995">Life Moments</text>
+  <g transform="translate(348 15)" fill="none" stroke="#ff809a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="7" width="26" height="21" rx="5"/><circle cx="16" cy="17" r="6"/><path d="M10 7l2-4h8l2 4M24 12h1"/></g>
+  <g fill="#d6dbea" font-size="17">
+    <text x="20" y="76">Share posts in a social feed and</text>
+    <text x="20" y="100">explore other people’s profiles</text>
+  </g>
+  <g transform="translate(20 124)"><rect width="63" height="28" rx="7" fill="#2a3042"/><text x="31.5" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">React</text></g>
+  <g transform="translate(91 124)"><rect width="106" height="28" rx="7" fill="#2a3042"/><text x="53" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">Redux Saga</text></g>
+  <g transform="translate(205 124)"><rect width="115" height="28" rx="7" fill="#2a3042"/><text x="57.5" y="19" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#e2e7f2">Django REST</text></g>
+</svg>

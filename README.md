@@ -22,6 +22,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 <details>
 <summary><strong>Frontend</strong></summary>
+<br>
 
 **Languages & markup**<br>
 <kbd><img src="assets/skills/html.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;HTML</kbd>
@@ -47,6 +48,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 <details>
 <summary><strong>Backend &amp; Data</strong></summary>
+<br>
 
 **Runtime & frameworks**<br>
 <kbd><img src="assets/skills/nodejs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Node.js</kbd>
@@ -66,9 +68,12 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 <details>
 <summary><strong>Mobile &amp; Desktop</strong></summary>
+<br>
 
 **Mobile**<br>
 <kbd><img src="assets/skills/reactnative.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;React&nbsp;Native</kbd>
+<kbd><img src="assets/skills/swift.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Swift</kbd>
+<kbd><img src="assets/skills/kotlin.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Kotlin</kbd>
 
 **Desktop**<br>
 <kbd><img src="assets/skills/tauri.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Tauri</kbd>
@@ -79,6 +84,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 <details>
 <summary><strong>Build &amp; Testing</strong></summary>
+<br>
 
 **Build**<br>
 <kbd><img src="assets/skills/webpack.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;webpack</kbd>
@@ -108,6 +114,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 <details>
 <summary><strong>DevOps</strong></summary>
+<br>
 
 **Infrastructure**<br>
 <kbd><img src="assets/skills/ubuntu.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ubuntu</kbd>
@@ -125,6 +132,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 <details>
 <summary><strong>AI</strong></summary>
+<br>
 
 **Agent Harness**<br>
 <kbd><img src="assets/skills/claudecode.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Claude&nbsp;Code</kbd>
@@ -139,6 +147,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 <details>
 <summary><strong>Developer Tools</strong></summary>
+<br>
 
 **Version control**<br>
 <kbd><img src="assets/skills/git.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Git</kbd>
@@ -166,11 +175,38 @@ Vue · Nuxt · Playwright · Electron · Svelte · Go · Kubernetes
 
 ## 📝 Projects
 
-* ### [Note Service 'YouNote'](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)
-* ### [Browser Extension 'Purify'](https://github.com/YarikMix/Purify)
-* ### [Electronic University](https://github.com/YarikMix/university)
-* ### [Social Network 'Life moments'](https://github.com/YarikMix/life-moments)
-* ### [Real Estate Agency](https://github.com/YarikMix/agency)
+<p align="center">
+  <a href="https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs"><img src="assets/projects/younote.svg" width="808" alt="YouNote — Write and share notes with your team · Frontend developer on a team of four (TypeScript, ScReact, Sass)"></a>
+</p>
+
+<p align="center"><a href="https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs">YouNote source</a> · <a href="https://www.figma.com/design/34KaYrmEwdC9vuisY3BoID/YouNote?node-id=0%3A1">Design</a></p>
+
+<p align="center">
+  <a href="https://github.com/YarikMix/Purify"><img src="assets/projects/purify.svg" alt="Purify — A browser extension that filters aggressive content on web pages (React, TypeScript, Manifest V3)"></a>
+  <a href="https://github.com/YarikMix/university"><img src="assets/projects/university.svg" alt="Electronic University — Build class schedules for BMSTU groups and review proposed classes (React Query, Django REST, PostgreSQL)"></a>
+  <a href="https://github.com/YarikMix/life-moments"><img src="assets/projects/life-moments.svg" alt="Life Moments — Share posts in a social feed and explore other people’s profiles (React, Redux Saga, Django REST)"></a>
+  <a href="https://github.com/YarikMix/agency"><img src="assets/projects/agency.svg" alt="Real Estate Agency — Browse property listings, filter by room count and track real estate deals (React, Redux Toolkit, PostgreSQL)"></a>
+</p>
+
+<details>
+<summary><strong>Project screenshots</strong></summary>
+<br>
+
+**[Electronic University](https://github.com/YarikMix/university)**
+
+![Electronic University home page](assets/projects/university.jpg)
+
+**[Life Moments](https://github.com/YarikMix/life-moments)**
+
+![Life Moments feed with posts and recommendations](assets/projects/life-moments.jpg)
+
+**[Real Estate Agency](https://github.com/YarikMix/agency)**
+
+![Real Estate Agency catalog with room filters](assets/projects/agency.jpg)
+
+</details>
+
+[View all repositories](https://github.com/YarikMix?tab=repositories)
 
 ## 📝👨‍🎓&nbsp;Education
 
