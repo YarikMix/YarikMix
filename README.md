@@ -20,69 +20,69 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 ### Frontend
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react)](https://skillicons.dev)
+![HTML](assets/skills/html.svg)&nbsp; ![CSS](assets/skills/css.svg)&nbsp; ![JavaScript](assets/skills/js.svg)&nbsp; ![TypeScript](assets/skills/ts.svg)&nbsp; ![React](assets/skills/react.svg)
 
-[![My Skills](https://skillicons.dev/icons?i=sass,bootstrap,materialui,tailwind,styledcomponents)](https://skillicons.dev)
+![Sass](assets/skills/sass.svg)&nbsp; ![Bootstrap](assets/skills/bootstrap.svg)&nbsp; ![Material UI](assets/skills/materialui.svg)&nbsp; ![Tailwind CSS](assets/skills/tailwind.svg)&nbsp; ![styled-components](assets/skills/styledcomponents.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=redux,reactquery,tanstack&theme=dark)
+![Redux](assets/skills/redux.svg)&nbsp; ![React Query](assets/skills/reactquery.svg)&nbsp; ![TanStack](assets/skills/tanstack.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=webpack,vite,babel,rollupjs,tsdown&theme=dark)
+![webpack](assets/skills/webpack.svg)&nbsp; ![Vite](assets/skills/vite.svg)&nbsp; ![Babel](assets/skills/babel.svg)&nbsp; ![Rollup](assets/skills/rollupjs.svg)&nbsp; ![tsdown](assets/skills/tsdown.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=jest,selenium,testinglibrary,vitest,cypress&theme=dark)
+![Jest](assets/skills/jest.svg)&nbsp; ![Selenium](assets/skills/selenium.svg)&nbsp; ![Testing Library](assets/skills/testinglibrary.svg)&nbsp; ![Vitest](assets/skills/vitest.svg)&nbsp; ![Cypress](assets/skills/cypress.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=eslint,prettier,stylelint&theme=dark)
+![ESLint](assets/skills/eslint.svg)&nbsp; ![Prettier](assets/skills/prettier.svg)&nbsp; ![Stylelint](assets/skills/stylelint.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=npm,yarn,bun&theme=dark)
+![npm](assets/skills/npm.svg)&nbsp; ![Yarn](assets/skills/yarn.svg)&nbsp; ![Bun](assets/skills/bun.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=storybook&theme=dark)
+![Storybook](assets/skills/storybook.svg)
 
 ### Backend
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=nodejs,express,hono,nestjs&theme=dark)
+![Node.js](assets/skills/nodejs.svg)&nbsp; ![Express](assets/skills/express.svg)&nbsp; ![Hono](assets/skills/hono.svg)&nbsp; ![NestJS](assets/skills/nestjs.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=djangorestframework,django&theme=dark)
+![Django REST framework](assets/skills/djangorestframework.svg)&nbsp; ![Django](assets/skills/django.svg)
 
 ### Mobile
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=reactnative&theme=dark)
+![React Native](assets/skills/reactnative.svg)
 
 ### Desktop
-[![My Skills](https://skillicons.dev/icons?i=tauri,electron,cs)](https://skillicons.dev)
+![Tauri](assets/skills/tauri.svg)&nbsp; ![Electron](assets/skills/electron.svg)&nbsp; ![C#](assets/skills/cs.svg)
 
 ### Database
-[![My Skills](https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb)](https://skillicons.dev)
+![PostgreSQL](assets/skills/postgres.svg)&nbsp; ![MySQL](assets/skills/mysql.svg)&nbsp; ![Redis](assets/skills/redis.svg)&nbsp; ![MongoDB](assets/skills/mongodb.svg)
 
 ### DevOps
-[![My Skills](https://skillicons.dev/icons?i=ubuntu,docker,nginx,githubactions,sentry,ansible)](https://skillicons.dev)
+![Ubuntu](assets/skills/ubuntu.svg)&nbsp; ![Docker](assets/skills/docker.svg)&nbsp; ![NGINX](assets/skills/nginx.svg)&nbsp; ![GitHub Actions](assets/skills/githubactions.svg)&nbsp; ![Sentry](assets/skills/sentry.svg)&nbsp; ![Ansible](assets/skills/ansible.svg)
 
 ### Tools
-[![My Skills](https://skillicons.dev/icons?i=github,gitlab,linux,bash)](https://skillicons.dev)
+![GitHub](assets/skills/github.svg)&nbsp; ![GitLab](assets/skills/gitlab.svg)&nbsp; ![Linux](assets/skills/linux.svg)&nbsp; ![Bash](assets/skills/bash.svg)
 
-[![My Skills](https://skillicons.dev/icons?i=git,postman,figma,webstorm)](https://skillicons.dev)
+![Git](assets/skills/git.svg)&nbsp; ![Postman](assets/skills/postman.svg)&nbsp; ![Figma](assets/skills/figma.svg)&nbsp; ![WebStorm](assets/skills/webstorm.svg)
 
 ## 🎯 Currently focused on
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=next&theme=dark)
+![Next.js](assets/skills/next.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=zustand,mobx&titles=true)
+![Zustand](assets/skills/zustand.svg "Zustand")&nbsp; ![MobX](assets/skills/mobx.svg "MobX")
 
-[![My Skills](https://skillicons.dev/icons?i=terraform,grafana,prometheus,alertmanager)](https://skillicons.dev)
+![Terraform](assets/skills/terraform.svg)&nbsp; ![Grafana](assets/skills/grafana.svg)&nbsp; ![Prometheus](assets/skills/prometheus.svg)&nbsp; ![Alertmanager](assets/skills/alertmanager.svg)
 
 ## 📖 Learning Next
 
 ### Frontend
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=vue,nuxt&theme=dark)
+![Vue](assets/skills/vue.svg)&nbsp; ![Nuxt](assets/skills/nuxt.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=playwright&theme=dark)
+![Playwright](assets/skills/playwright.svg)
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=electron,svelte&theme=dark)
+![Electron](assets/skills/electron.svg)&nbsp; ![Svelte](assets/skills/svelte.svg)
 
 ### Backend
 
-[![My Skills](https://skillicons.dev/icons?i=go)](https://skillicons.dev)
+![Go](assets/skills/go.svg)
 
 ### DevOps
 
-[![My Skills](https://skillicons.dev/icons?i=kubernetes)](https://skillicons.dev)
+![Kubernetes](assets/skills/kubernetes.svg)
 
 ## 📝 Projects
 
