@@ -187,16 +187,35 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 ## 📝 Projects
 
-<p align="center">
-  <a href="https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs"><img src="assets/projects/younote.svg" width="808" alt="YouNote — Write and share notes with your team · Frontend developer on a team of four (TypeScript, ScReact, Sass)"></a>
-</p>
+**[YouNote](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)**<br>
+A collaborative note-taking app built by a team of four<br>
+I worked on the frontend, including shared notes and real-time invitations<br>
+<img src="assets/skills/ts.svg" width="22" height="22" align="absmiddle" alt="TypeScript" title="TypeScript">
+<img src="assets/skills/sass.svg" width="22" height="22" align="absmiddle" alt="Sass" title="Sass"> ScReact
 
-<p align="center">
-  <a href="https://github.com/YarikMix/Purify"><img src="assets/projects/purify.svg" alt="Purify — A browser extension that filters aggressive content on web pages (React, TypeScript, Manifest V3)"></a>
-  <a href="https://github.com/YarikMix/university"><img src="assets/projects/university.svg" alt="Electronic University — Build class schedules for BMSTU groups and review proposed classes (React Query, Django REST, PostgreSQL)"></a>
-  <a href="https://github.com/YarikMix/life-moments"><img src="assets/projects/life-moments.svg" alt="Life Moments — Share posts in a social feed and explore other people’s profiles (React, Redux Saga, Django REST)"></a>
-  <a href="https://github.com/YarikMix/agency"><img src="assets/projects/agency.svg" alt="Real Estate Agency — Browse property listings, filter by room count and track real estate deals (React, Redux Toolkit, PostgreSQL)"></a>
-</p>
+**[Purify](https://github.com/YarikMix/Purify)**<br>
+A browser extension that replaces aggressive language on web pages and simplifies text<br>
+<img src="assets/skills/react.svg" width="22" height="22" align="absmiddle" alt="React" title="React">
+<img src="assets/skills/ts.svg" width="22" height="22" align="absmiddle" alt="TypeScript" title="TypeScript">
+<img src="assets/skills/vite.svg" width="22" height="22" align="absmiddle" alt="Vite" title="Vite"> Manifest V3
+
+**[Electronic University](https://github.com/YarikMix/university)**<br>
+Class scheduling and lesson approval system for BMSTU<br>
+<img src="assets/skills/reactquery.svg" width="22" height="22" align="absmiddle" alt="React Query" title="React Query">
+<img src="assets/skills/djangorestframework.svg" width="22" height="22" align="absmiddle" alt="Django REST Framework" title="Django REST Framework">
+<img src="assets/skills/postgres.svg" width="22" height="22" align="absmiddle" alt="PostgreSQL" title="PostgreSQL">
+
+**[Life Moments](https://github.com/YarikMix/life-moments)**<br>
+A social network with tagged posts, comments and an activity feed<br>
+<img src="assets/skills/react.svg" width="22" height="22" align="absmiddle" alt="React" title="React">
+<img src="assets/skills/redux.svg" width="22" height="22" align="absmiddle" alt="Redux Saga" title="Redux Saga">
+<img src="assets/skills/djangorestframework.svg" width="22" height="22" align="absmiddle" alt="Django REST Framework" title="Django REST Framework">
+
+**[Real Estate Agency](https://github.com/YarikMix/agency)**<br>
+Property listings, deal tracking and document management for real estate agents<br>
+<img src="assets/skills/react.svg" width="22" height="22" align="absmiddle" alt="React" title="React">
+<img src="assets/skills/redux.svg" width="22" height="22" align="absmiddle" alt="Redux Toolkit" title="Redux Toolkit">
+<img src="assets/skills/postgres.svg" width="22" height="22" align="absmiddle" alt="PostgreSQL" title="PostgreSQL">
 
 ## 📝👨‍🎓&nbsp;Education
 
