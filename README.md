@@ -194,7 +194,7 @@ As one of two frontend developers, I worked on sharing and real-time invitations
 
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/sass.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Sass</kbd>
-<a href="https://github.com/veglem/ScReact"><kbd>ScReact</kbd></a>
+<a href="https://github.com/veglem/ScReact"><kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;ScReact</kbd></a>
 
 ---
 
