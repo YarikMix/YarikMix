@@ -219,7 +219,7 @@ BMSTU administrators can check room availability and approve proposed classes
 
 ---
 
-### <a href="assets/projects/life-moments.webp"><img align="right" width="23%" src="assets/projects/thumbs/life-moments.webp" alt="Open the full Life Moments feed screenshot"></a> [Life Moments](https://github.com/YarikMix/life-moments)
+### <a href="assets/projects/life-moments.webp"><img align="right" width="23%" src="assets/projects/life-moments.webp" alt="Open the full Life Moments feed screenshot"></a> [Life Moments](https://github.com/YarikMix/life-moments)
 
 A social feed with tagged photo posts, comments and follow suggestions
 
