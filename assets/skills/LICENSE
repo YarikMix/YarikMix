@@ -110,6 +110,8 @@ SOFTWARE.
 
 ---
 
+https://github.com/devicons/devicon/blob/master/icons/ohmyzsh/ohmyzsh-original.svg
+ohmyzsh.png: Oh My Zsh mark rendered at 96 × 96 pixels on a dark background
 https://github.com/devicons/devicon/blob/master/icons/unix/unix-original.svg
 unix.svg: light blue mark on a dark background
 
@@ -139,6 +141,9 @@ SOFTWARE.
 
 https://github.com/simple-icons/simple-icons/blob/develop/icons/apple.svg
 apple-mono.svg: white Apple mark on a dark background (CC0-1.0)
+
+https://github.com/simple-icons/simple-icons/blob/develop/icons/iterm2.svg
+iterm2.svg: iTerm2 mark on a dark background (CC0-1.0)
 
 https://github.com/simple-icons/simple-icons/blob/develop/icons/lefthook.svg
 lefthook.svg: Lefthook mark on a dark background (CC0-1.0)
