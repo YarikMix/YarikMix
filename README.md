@@ -119,6 +119,11 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/eslint.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;ESLint</kbd>
 <kbd><img src="assets/skills/prettier.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Prettier</kbd>
 <kbd><img src="assets/skills/stylelint.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Stylelint</kbd>
+<kbd><img src="assets/skills/oxc.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Oxlint</kbd>
+<kbd><img src="assets/skills/oxc.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Oxfmt</kbd>
+<kbd><img src="assets/skills/husky.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Husky</kbd>
+<kbd><img src="assets/skills/lint-staged.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;lint-staged</kbd>
+<kbd><img src="assets/skills/lefthook.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Lefthook</kbd>
 
 </details>
 
