@@ -142,9 +142,6 @@ SOFTWARE.
 https://github.com/simple-icons/simple-icons/blob/develop/icons/apple.svg
 apple-mono.svg: white Apple mark on a dark background (CC0-1.0)
 
-https://github.com/simple-icons/simple-icons/blob/develop/icons/iterm2.svg
-iterm2.svg: iTerm2 mark on a dark background (CC0-1.0)
-
 https://github.com/simple-icons/simple-icons/blob/develop/icons/lefthook.svg
 lefthook.svg: Lefthook mark on a dark background (CC0-1.0)
 
@@ -280,6 +277,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
+
+https://iterm2.com/
+iterm2.png: iTerm2 3.7.10 application icon from iTerm2 App Icon for Release.icns, cropped to remove outer padding
 
 https://www.charlesproxy.com/
 charles.png: Charles Proxy application icon from charles.icns, used to identify the app
