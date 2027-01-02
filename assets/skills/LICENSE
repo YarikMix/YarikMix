@@ -214,9 +214,20 @@ SOFTWARE.
 
 ---
 
+https://www.charlesproxy.com/
+charles.png: Charles Proxy application icon from charles.icns, used to identify the app
+
+https://proxyman.com/assets/images/AppIcon_v2.png
+proxyman.png: Proxyman application icon, used to identify the app
+
+---
+
 https://github.com/herdrdev/herdr
 
 Herdr logo adapted with rounded corners
+
+https://github.com/appium/appium/blob/master/packages/appium/docs/overrides/assets/images/appium-logo.png
+appium.png: Appium logo resized to 128 × 128 pixels
 
 Apache License
                            Version 2.0, January 2004

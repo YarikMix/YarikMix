@@ -157,6 +157,9 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/refero.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Refero</kbd>
 <kbd><img src="assets/skills/peekaboo.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Peekaboo</kbd>
 <kbd><img src="assets/skills/context7.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Context7</kbd>
+<kbd><img src="assets/skills/chromedevtools.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Chrome&nbsp;DevTools</kbd>
+<kbd><img src="assets/skills/safari.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Safari</kbd>
+<kbd><img src="assets/skills/appium.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Appium</kbd>
 
 </details>
 
@@ -182,6 +185,10 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 **Design & API**<br>
 <kbd><img src="assets/skills/figma.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Figma</kbd>
 <kbd><img src="assets/skills/postman.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Postman</kbd>
+
+**Network debugging**<br>
+<kbd><img src="assets/skills/charles.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Charles&nbsp;Proxy</kbd>
+<kbd><img src="assets/skills/proxyman.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Proxyman</kbd>
 
 </details>
 
