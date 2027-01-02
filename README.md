@@ -192,8 +192,8 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 ### <a href="assets/projects/younote.webp"><img align="right" width="23%" src="assets/projects/thumbs/younote.webp" alt="Open the full YouNote editor screenshot"></a> 📓 [YouNote](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)
 
-Four of us built this note editor<br>
-As one of two frontend developers, I worked on sharing and real-time invitations
+Our team built an online note-taking app<br>
+I was responsible for the entire frontend
 
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/sass.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Sass</kbd>
