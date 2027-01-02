@@ -39,10 +39,13 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 
 **State & data**<br>
 <kbd><img src="assets/skills/redux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Redux</kbd>
+<kbd><img src="assets/skills/redux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Redux&nbsp;Toolkit</kbd>
+<kbd><img src="assets/skills/reduxsaga.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Redux&nbsp;Saga</kbd>
 <kbd><img src="assets/skills/zustand.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zustand</kbd>
 <kbd><img src="assets/skills/mobx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;MobX</kbd>
 <kbd><img src="assets/skills/reactquery.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;React&nbsp;Query</kbd>
 <kbd><img src="assets/skills/tanstack.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;TanStack</kbd>
+<kbd><img src="assets/skills/socketio.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Socket.IO</kbd>
 
 </details>
 
@@ -118,7 +121,6 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <br>
 
 **Infrastructure**<br>
-<kbd><img src="assets/skills/ubuntu.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ubuntu</kbd>
 <kbd><img src="assets/skills/docker.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Docker</kbd>
 <kbd><img src="assets/skills/nginx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;NGINX</kbd>
 <kbd><img src="assets/skills/ansible.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ansible</kbd>
@@ -126,6 +128,7 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 
 **CI/CD**<br>
 <kbd><img src="assets/skills/githubactions.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitHub&nbsp;Actions</kbd>
+<kbd><img src="assets/skills/gitlab.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitLab&nbsp;CI/CD</kbd>
 
 **Monitoring**<br>
 <kbd><img src="assets/skills/grafana.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Grafana</kbd>
@@ -172,8 +175,14 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/github.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitHub</kbd>
 <kbd><img src="assets/skills/gitlab.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitLab</kbd>
 
-**Environment**<br>
+**Operating systems**<br>
+<kbd><img src="assets/skills/unix.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Unix</kbd>
 <kbd><img src="assets/skills/linux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Linux</kbd>
+<kbd><img src="assets/skills/ubuntu.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ubuntu</kbd>
+<kbd><img src="assets/skills/macos.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;macOS</kbd>
+<kbd><img src="assets/skills/windows.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Windows</kbd>
+
+**Shells**<br>
 <kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
 <kbd><img src="assets/skills/zsh.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zsh</kbd>
 
@@ -192,6 +201,21 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 
 </details>
 
+<details>
+<summary><strong>Collaboration</strong></summary>
+<br>
+
+**Atlassian**<br>
+<kbd><img src="assets/skills/jira.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Jira</kbd>
+<kbd><img src="assets/skills/confluence.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Confluence</kbd>
+
+**Processes**<br>
+<kbd><img src="assets/skills/agile.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Agile</kbd>
+<kbd><img src="assets/skills/scrum.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Scrum</kbd>
+<kbd><img src="assets/skills/kanban.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Kanban</kbd>
+
+</details>
+
 ---
 
 **Currently focused on**<br>
@@ -201,7 +225,6 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 **Learning next**<br>
 <kbd><img src="assets/skills/vue.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vue</kbd>
 <kbd><img src="assets/skills/nuxt.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Nuxt</kbd>
-<kbd><img src="assets/skills/electron.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Electron</kbd>
 <kbd><img src="assets/skills/svelte.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Svelte</kbd>
 <kbd><img src="assets/skills/astro.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Astro</kbd>
 <kbd><img src="assets/skills/remix.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Remix</kbd>
