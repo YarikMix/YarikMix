@@ -151,6 +151,10 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/herdr.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Herdr</kbd>
 <kbd><img src="assets/skills/orca.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Orca</kbd>
 
+**SDD**<br>
+<kbd><img src="assets/skills/superpowers.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Superpowers</kbd>
+<kbd><img src="assets/skills/spec-kit.webp" width="24" height="24" align="absmiddle" alt="">&nbsp;Spec&nbsp;Kit</kbd>
+
 </details>
 
 <details>
@@ -166,8 +170,10 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/linux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Linux</kbd>
 <kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
 
-**IDE**<br>
+**IDEs & Editors**<br>
 <kbd><img src="assets/skills/webstorm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;WebStorm</kbd>
+<kbd><img src="assets/skills/vscode.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;VS&nbsp;Code</kbd>
+<kbd><img src="assets/skills/sublime.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Sublime&nbsp;Text</kbd>
 
 **Design & API**<br>
 <kbd><img src="assets/skills/figma.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Figma</kbd>
@@ -179,13 +185,15 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 **Currently focused on**<br>
 <kbd><img src="assets/skills/next.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Next.js</kbd>
+<kbd><img src="assets/skills/go.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Go</kbd>
 
 **Learning next**<br>
 <kbd><img src="assets/skills/vue.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vue</kbd>
 <kbd><img src="assets/skills/nuxt.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Nuxt</kbd>
 <kbd><img src="assets/skills/electron.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Electron</kbd>
 <kbd><img src="assets/skills/svelte.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Svelte</kbd>
-<kbd><img src="assets/skills/go.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Go</kbd>
+<kbd><img src="assets/skills/astro.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Astro</kbd>
+<kbd><img src="assets/skills/remix.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Remix</kbd>
 <kbd><img src="assets/skills/kubernetes.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Kubernetes</kbd>
 
 ## 📝 Projects
