@@ -36,6 +36,13 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 
 ---
 
+https://apptracer.ru/favicon@2x.png
+tracer.png: Tracer brand icon, used to identify the service (https://cloud.vk.ru/app-tracer/)
+
+---
+
+https://github.com/DietrichGebert/ponytail/blob/main/assets/codex-icon.png
+ponytail.png: transparent side padding added to preserve the aspect ratio
 https://github.com/obra/superpowers/blob/main/assets/superpowers-small.svg
 superpowers.svg: white mark on a dark background
 https://github.com/github/spec-kit/blob/main/media/logo_small.webp
@@ -43,6 +50,7 @@ spec-kit.webp
 
 MIT License
 
+Copyright (c) 2026 DietrichGebert
 Copyright (c) 2025 Jesse Vincent
 Copyright GitHub, Inc.
 

@@ -122,7 +122,9 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 
 **Infrastructure**<br>
 <kbd><img src="assets/skills/docker.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Docker</kbd>
-<kbd><img src="assets/skills/nginx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;NGINX</kbd>
+<kbd><img src="assets/skills/nginx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;nginx</kbd>
+<kbd><img src="assets/skills/caddy.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Caddy</kbd>
+<kbd><img src="assets/skills/openstack.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;OpenStack</kbd>
 <kbd><img src="assets/skills/ansible.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ansible</kbd>
 <kbd><img src="assets/skills/pulumi.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Pulumi</kbd>
 
@@ -136,6 +138,7 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 
 **Error tracking**<br>
 <kbd><img src="assets/skills/sentry.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Sentry</kbd>
+<a href="https://apptracer.ru/"><kbd><img src="assets/skills/tracer.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Tracer</kbd></a>
 
 </details>
 
@@ -155,6 +158,9 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 **SDD**<br>
 <kbd><img src="assets/skills/superpowers.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Superpowers</kbd>
 <kbd><img src="assets/skills/spec-kit.webp" width="24" height="24" align="absmiddle" alt="">&nbsp;Spec&nbsp;Kit</kbd>
+
+**Agent skills**<br>
+<kbd><img src="assets/skills/ponytail.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Ponytail</kbd>
 
 **MCP**<br>
 <kbd><img src="assets/skills/refero.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Refero</kbd>
