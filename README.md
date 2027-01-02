@@ -62,6 +62,12 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/django.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Django</kbd>
 <kbd><img src="assets/skills/djangorestframework.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Django&nbsp;REST&nbsp;framework</kbd>
 
+**API**<br>
+<kbd><img src="assets/skills/swagger.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Swagger</kbd>
+<a href="https://openapi-ts.dev/"><kbd><img src="assets/skills/openapi-ts.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;openapi-typescript</kbd></a>
+<a href="https://openapi-ts.dev/openapi-fetch/"><kbd><img src="assets/skills/openapi-ts.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;openapi-fetch</kbd></a>
+<kbd><img src="assets/skills/trpc.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;tRPC</kbd>
+
 **Databases & cache**<br>
 <kbd><img src="assets/skills/postgres.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd>
 <kbd><img src="assets/skills/mysql.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;MySQL</kbd>
@@ -96,6 +102,10 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/babel.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Babel</kbd>
 <kbd><img src="assets/skills/rollupjs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Rollup</kbd>
 <kbd><img src="assets/skills/tsdown.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;tsdown</kbd>
+
+**Monorepos**<br>
+<kbd><img src="assets/skills/turborepo.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Turborepo</kbd>
+<kbd><img src="assets/skills/bun.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bun&nbsp;workspaces</kbd>
 
 **Package managers**<br>
 <kbd><img src="assets/skills/npm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;npm</kbd>
@@ -142,6 +152,10 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 **CI/CD**<br>
 <kbd><img src="assets/skills/githubactions.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitHub&nbsp;Actions</kbd>
 <kbd><img src="assets/skills/gitlab.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitLab&nbsp;CI/CD</kbd>
+
+**Release automation**<br>
+<kbd><img src="assets/skills/semantic-release.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;semantic-release</kbd>
+<kbd><img src="assets/skills/release-please.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Release&nbsp;Please</kbd>
 
 **Monitoring**<br>
 <kbd><img src="assets/skills/grafana.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Grafana</kbd>
