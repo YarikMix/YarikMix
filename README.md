@@ -14,8 +14,6 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 </p>
 </div>
 
-Bachelor's degree graduate of Bauman Moscow State Technical University. VK Education graduate. VK Education mentor. Currently working in VK as Frontend Developer
-
 ## 💻 Skills and Tools
 
 <img src="assets/skills/ts.svg" width="36" height="36" alt="TypeScript"> &nbsp; <img src="assets/skills/js.svg" width="36" height="36" alt="JavaScript"> &nbsp; <img src="assets/skills/react.svg" width="36" height="36" alt="React"> &nbsp; <img src="assets/skills/redux.svg" width="36" height="36" alt="Redux"> &nbsp; <img src="assets/skills/reactquery.svg" width="36" height="36" alt="React Query"> &nbsp; <img src="assets/skills/vite.svg" width="36" height="36" alt="Vite"> &nbsp; <img src="assets/skills/vitest.svg" width="36" height="36" alt="Vitest"> &nbsp; <img src="assets/skills/storybook.svg" width="36" height="36" alt="Storybook">
@@ -155,6 +153,11 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/superpowers.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Superpowers</kbd>
 <kbd><img src="assets/skills/spec-kit.webp" width="24" height="24" align="absmiddle" alt="">&nbsp;Spec&nbsp;Kit</kbd>
 
+**MCP**<br>
+<kbd><img src="assets/skills/refero.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Refero</kbd>
+<kbd><img src="assets/skills/peekaboo.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Peekaboo</kbd>
+<kbd><img src="assets/skills/context7.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Context7</kbd>
+
 </details>
 
 <details>
@@ -169,6 +172,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 **Environment**<br>
 <kbd><img src="assets/skills/linux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Linux</kbd>
 <kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
+<kbd><img src="assets/skills/zsh.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zsh</kbd>
 
 **IDEs & Editors**<br>
 <kbd><img src="assets/skills/webstorm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;WebStorm</kbd>
@@ -201,7 +205,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 ### <a href="assets/projects/younote.webp"><img align="right" width="23%" src="assets/projects/thumbs/younote.webp" alt="Open the full YouNote editor screenshot"></a> 📓 [YouNote](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)
 
 Our team built an online note-taking app<br>
-I was responsible for the entire frontend
+I was responsible for the entire frontend and design
 
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/sass.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Sass</kbd>
