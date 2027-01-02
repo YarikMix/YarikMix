@@ -186,6 +186,8 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 
 **Agent skills**<br>
 <kbd><img src="assets/skills/ponytail.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Ponytail</kbd>
+<kbd><img src="assets/skills/humanizer.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Humanizer</kbd>
+<kbd><img src="assets/skills/humanizer-ru.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Humanizer-RU</kbd>
 
 **MCP**<br>
 <kbd><img src="assets/skills/refero.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Refero</kbd>
