@@ -14,7 +14,7 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 </p>
 </div>
 
-Bachelor's degree graduate of Bauman Moscow State Technical University. VK Education graduate. VK Education mentor. Currently working in VK as Frontend Developer.
+Bachelor's degree graduate of Bauman Moscow State Technical University. VK Education graduate. VK Education mentor. Currently working in VK as Frontend Developer
 
 ## 💻 Skills and Tools
 
@@ -187,35 +187,56 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 ## 📝 Projects
 
-**[YouNote](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)**<br>
-A collaborative note-taking app built by a team of four<br>
-I worked on the frontend, including shared notes and real-time invitations<br>
-<img src="assets/skills/ts.svg" width="22" height="22" align="absmiddle" alt="TypeScript" title="TypeScript">
-<img src="assets/skills/sass.svg" width="22" height="22" align="absmiddle" alt="Sass" title="Sass"> ScReact
+### <a href="assets/projects/younote.webp"><img align="right" width="23%" src="assets/projects/thumbs/younote.webp" alt="Open the full YouNote editor screenshot"></a> 📓 [YouNote](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)
 
-**[Purify](https://github.com/YarikMix/Purify)**<br>
-A browser extension that replaces aggressive language on web pages and simplifies text<br>
-<img src="assets/skills/react.svg" width="22" height="22" align="absmiddle" alt="React" title="React">
-<img src="assets/skills/ts.svg" width="22" height="22" align="absmiddle" alt="TypeScript" title="TypeScript">
-<img src="assets/skills/vite.svg" width="22" height="22" align="absmiddle" alt="Vite" title="Vite"> Manifest V3
+Four of us built this note editor<br>
+As one of two frontend developers, I worked on sharing and real-time invitations
 
-**[Electronic University](https://github.com/YarikMix/university)**<br>
-Class scheduling and lesson approval system for BMSTU<br>
-<img src="assets/skills/reactquery.svg" width="22" height="22" align="absmiddle" alt="React Query" title="React Query">
-<img src="assets/skills/djangorestframework.svg" width="22" height="22" align="absmiddle" alt="Django REST Framework" title="Django REST Framework">
-<img src="assets/skills/postgres.svg" width="22" height="22" align="absmiddle" alt="PostgreSQL" title="PostgreSQL">
+<kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
+<kbd><img src="assets/skills/sass.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Sass</kbd>
+<kbd><img src="assets/skills/webpack.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;webpack</kbd>
+<a href="https://github.com/veglem/ScReact"><kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;ScReact</kbd></a>
 
-**[Life Moments](https://github.com/YarikMix/life-moments)**<br>
-A social network with tagged posts, comments and an activity feed<br>
-<img src="assets/skills/react.svg" width="22" height="22" align="absmiddle" alt="React" title="React">
-<img src="assets/skills/redux.svg" width="22" height="22" align="absmiddle" alt="Redux Saga" title="Redux Saga">
-<img src="assets/skills/djangorestframework.svg" width="22" height="22" align="absmiddle" alt="Django REST Framework" title="Django REST Framework">
+---
 
-**[Real Estate Agency](https://github.com/YarikMix/agency)**<br>
-Property listings, deal tracking and document management for real estate agents<br>
-<img src="assets/skills/react.svg" width="22" height="22" align="absmiddle" alt="React" title="React">
-<img src="assets/skills/redux.svg" width="22" height="22" align="absmiddle" alt="Redux Toolkit" title="Redux Toolkit">
-<img src="assets/skills/postgres.svg" width="22" height="22" align="absmiddle" alt="PostgreSQL" title="PostgreSQL">
+### <a href="assets/projects/purify.webp"><img align="right" width="23%" src="assets/projects/thumbs/purify.webp" alt="Open the full Purify extension screenshot"></a> 🛡️ [Purify](https://github.com/YarikMix/Purify)
+
+A browser extension that filters aggressive language and simplifies selected text
+
+<kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</kbd>
+<kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
+<kbd><img src="assets/skills/vite.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Vite</kbd>
+<kbd><img src="assets/skills/crxjs.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;CRXJS</kbd><br clear="right">
+
+---
+
+### <a href="assets/projects/university.webp"><img align="right" width="23%" src="assets/projects/thumbs/university.webp" alt="Open the full class approval screen"></a> 🎓 [Electronic University](https://github.com/YarikMix/university)
+
+BMSTU administrators can check room availability and approve proposed classes
+
+<kbd><img src="assets/skills/reactquery.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React&nbsp;Query</kbd>
+<kbd><img src="assets/skills/djangorestframework.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Django&nbsp;REST&nbsp;Framework</kbd>
+<kbd><img src="assets/skills/postgres.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd>
+
+---
+
+### <a href="assets/projects/life-moments.webp"><img align="right" width="23%" src="assets/projects/life-moments.webp" alt="Open the full Life Moments feed screenshot"></a> 📸 [Life Moments](https://github.com/YarikMix/life-moments)
+
+A social feed with tagged photo posts, comments and follow suggestions
+
+<kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</kbd>
+<kbd><img src="assets/skills/redux.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Redux&nbsp;Saga</kbd>
+<kbd><img src="assets/skills/djangorestframework.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Django&nbsp;REST&nbsp;Framework</kbd>
+
+---
+
+### <a href="assets/projects/agency.webp"><img align="right" width="23%" src="assets/projects/thumbs/agency.webp" alt="Open the full property catalog screenshot"></a> 🏠 [Real Estate Agency](https://github.com/YarikMix/agency)
+
+Agents can filter listings by room count, track deals and manage documents
+
+<kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</kbd>
+<kbd><img src="assets/skills/redux.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Redux&nbsp;Toolkit</kbd>
+<kbd><img src="assets/skills/postgres.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd>
 
 ## 📝👨‍🎓&nbsp;Education
 
