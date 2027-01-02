@@ -41,6 +41,8 @@ tracer.png: Tracer brand icon, used to identify the service (https://cloud.vk.ru
 
 ---
 
+https://github.com/jdx/mise/blob/main/docs/public/logo-dark.svg
+mise.svg: white mark on a dark background
 https://github.com/DietrichGebert/ponytail/blob/main/assets/codex-icon.png
 ponytail.png: transparent side padding added to preserve the aspect ratio
 https://github.com/obra/superpowers/blob/main/assets/superpowers-small.svg
@@ -50,6 +52,7 @@ spec-kit.webp
 
 MIT License
 
+Copyright (c) 2025-2027 Jeff Dickey
 Copyright (c) 2026 DietrichGebert
 Copyright (c) 2025 Jesse Vincent
 Copyright GitHub, Inc.
@@ -130,6 +133,15 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
+
+https://github.com/simple-icons/simple-icons/blob/develop/icons/apple.svg
+apple-mono.svg: white Apple mark on a dark background (CC0-1.0)
+
+https://github.com/simple-icons/simple-icons/blob/develop/icons/nvm.svg
+nvm.svg: nvm mark on a dark background (CC0-1.0)
+
+https://github.com/simple-icons/simple-icons/blob/develop/icons/webdriverio.svg
+wdio.svg: WebdriverIO mark in orange and white (CC0-1.0)
 
 https://github.com/simple-icons/simple-icons/blob/develop/icons/reduxsaga.svg
 reduxsaga.svg: Redux Saga mark on a dark background (CC0-1.0)

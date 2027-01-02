@@ -55,6 +55,7 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 
 **Runtime & frameworks**<br>
 <kbd><img src="assets/skills/nodejs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Node.js</kbd>
+<kbd><img src="assets/skills/bun.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bun</kbd>
 <kbd><img src="assets/skills/express.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Express</kbd>
 <kbd><img src="assets/skills/hono.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Hono</kbd>
 <kbd><img src="assets/skills/nestjs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;NestJS</kbd>
@@ -96,10 +97,14 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/rollupjs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Rollup</kbd>
 <kbd><img src="assets/skills/tsdown.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;tsdown</kbd>
 
-**Packages & runtime**<br>
+**Package managers**<br>
 <kbd><img src="assets/skills/npm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;npm</kbd>
 <kbd><img src="assets/skills/yarn.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Yarn</kbd>
 <kbd><img src="assets/skills/bun.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bun</kbd>
+
+**Version managers**<br>
+<kbd><img src="assets/skills/nvm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;nvm</kbd>
+<kbd><img src="assets/skills/mise.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;mise</kbd>
 
 **Testing**<br>
 <kbd><img src="assets/skills/jest.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Jest</kbd>
@@ -108,6 +113,7 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/vitest.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vitest</kbd>
 <kbd><img src="assets/skills/cypress.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Cypress</kbd>
 <kbd><img src="assets/skills/playwright.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Playwright</kbd>
+<kbd><img src="assets/skills/wdio.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;WDIO</kbd>
 
 **Code quality**<br>
 <kbd><img src="assets/skills/eslint.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;ESLint</kbd>
@@ -186,7 +192,7 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/linux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Linux</kbd>
 <kbd><img src="assets/skills/ubuntu.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ubuntu</kbd>
 <kbd><img src="assets/skills/windows.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Windows</kbd>
-<kbd><img src="assets/skills/apple.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;macOS</kbd>
+<kbd><img src="assets/skills/apple-mono.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;macOS</kbd>
 
 **Shells**<br>
 <kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
