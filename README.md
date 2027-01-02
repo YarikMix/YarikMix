@@ -41,6 +41,8 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 **State & data**<br>
 <kbd><img src="assets/skills/redux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Redux</kbd>
+<kbd><img src="assets/skills/zustand.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zustand</kbd>
+<kbd><img src="assets/skills/mobx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;MobX</kbd>
 <kbd><img src="assets/skills/reactquery.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;React&nbsp;Query</kbd>
 <kbd><img src="assets/skills/tanstack.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;TanStack</kbd>
 
@@ -104,6 +106,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/testinglibrary.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Testing&nbsp;Library</kbd>
 <kbd><img src="assets/skills/vitest.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vitest</kbd>
 <kbd><img src="assets/skills/cypress.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Cypress</kbd>
+<kbd><img src="assets/skills/playwright.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Playwright</kbd>
 
 **Code quality**<br>
 <kbd><img src="assets/skills/eslint.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;ESLint</kbd>
@@ -176,14 +179,10 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 **Currently focused on**<br>
 <kbd><img src="assets/skills/next.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Next.js</kbd>
-<kbd><img src="assets/skills/zustand.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zustand</kbd>
-<kbd><img src="assets/skills/mobx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;MobX</kbd>
-<kbd><img src="assets/skills/terraform.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Terraform</kbd>
 
 **Learning next**<br>
 <kbd><img src="assets/skills/vue.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vue</kbd>
 <kbd><img src="assets/skills/nuxt.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Nuxt</kbd>
-<kbd><img src="assets/skills/playwright.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Playwright</kbd>
 <kbd><img src="assets/skills/electron.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Electron</kbd>
 <kbd><img src="assets/skills/svelte.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Svelte</kbd>
 <kbd><img src="assets/skills/go.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Go</kbd>
