@@ -187,12 +187,10 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 ## 📝 Projects
 
-<a href="assets/projects/younote.webp"><img align="right" width="23%" src="assets/projects/thumbs/younote.webp" alt="Open the full YouNote editor screenshot"></a>
+### <a href="assets/projects/younote.webp"><img align="right" width="23%" src="assets/projects/thumbs/younote.webp" alt="Open the full YouNote editor screenshot"></a> [YouNote](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)
 
-### [YouNote](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)
-
-Four of us built this collaborative note editor<br>
-As one of two frontend developers, I worked on sharing and live invitations
+Four of us built this note editor<br>
+As one of two frontend developers, I worked on sharing and real-time invitations
 
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/sass.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Sass</kbd>
@@ -200,9 +198,7 @@ As one of two frontend developers, I worked on sharing and live invitations
 
 ---
 
-<a href="assets/projects/purify.webp"><img align="right" width="23%" src="assets/projects/thumbs/purify.webp" alt="Open the full Purify extension screenshot"></a>
-
-### [Purify](https://github.com/YarikMix/Purify)
+### <a href="assets/projects/purify.webp"><img align="right" width="23%" src="assets/projects/thumbs/purify.webp" alt="Open the full Purify extension screenshot"></a> [Purify](https://github.com/YarikMix/Purify)
 
 A browser extension that filters aggressive language and simplifies selected text
 
@@ -213,9 +209,7 @@ A browser extension that filters aggressive language and simplifies selected tex
 
 ---
 
-<a href="assets/projects/university.webp"><img align="right" width="23%" src="assets/projects/thumbs/university.webp" alt="Open the full class approval screen"></a>
-
-### [Electronic University](https://github.com/YarikMix/university)
+### <a href="assets/projects/university.webp"><img align="right" width="23%" src="assets/projects/thumbs/university.webp" alt="Open the full class approval screen"></a> [Electronic University](https://github.com/YarikMix/university)
 
 BMSTU administrators can check room availability and approve proposed classes
 
@@ -225,9 +219,7 @@ BMSTU administrators can check room availability and approve proposed classes
 
 ---
 
-<a href="assets/projects/life-moments.webp"><img align="right" width="23%" src="assets/projects/thumbs/life-moments.webp" alt="Open the full Life Moments feed screenshot"></a>
-
-### [Life Moments](https://github.com/YarikMix/life-moments)
+### <a href="assets/projects/life-moments.webp"><img align="right" width="23%" src="assets/projects/thumbs/life-moments.webp" alt="Open the full Life Moments feed screenshot"></a> [Life Moments](https://github.com/YarikMix/life-moments)
 
 A social feed with tagged photo posts, comments and follow suggestions
 
@@ -237,9 +229,7 @@ A social feed with tagged photo posts, comments and follow suggestions
 
 ---
 
-<a href="assets/projects/agency.webp"><img align="right" width="23%" src="assets/projects/thumbs/agency.webp" alt="Open the full property catalog screenshot"></a>
-
-### [Real Estate Agency](https://github.com/YarikMix/agency)
+### <a href="assets/projects/agency.webp"><img align="right" width="23%" src="assets/projects/thumbs/agency.webp" alt="Open the full property catalog screenshot"></a> [Real Estate Agency](https://github.com/YarikMix/agency)
 
 Agents can filter listings by room count, track deals and manage documents
 
