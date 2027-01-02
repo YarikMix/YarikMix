@@ -198,14 +198,14 @@ As one of two frontend developers, I worked on sharing and real-time invitations
 
 ---
 
-### <a href="assets/projects/purify.webp"><img align="right" width="23%" src="assets/projects/thumbs/purify.webp" alt="Open the full Purify extension screenshot"></a> [Purify](https://github.com/YarikMix/Purify)
+### <a href="assets/projects/purify.webp"><img align="right" width="110" src="assets/projects/purify.webp" alt="Open the full Purify extension screenshot"></a> [Purify](https://github.com/YarikMix/Purify)
 
 A browser extension that filters aggressive language and simplifies selected text
 
 <kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</kbd>
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/vite.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Vite</kbd>
-<kbd>Manifest&nbsp;V3</kbd>
+<kbd>Manifest&nbsp;V3</kbd><br clear="right">
 
 ---
 
