@@ -14,7 +14,7 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 </p>
 </div>
 
-Bachelor's degree graduate of Bauman Moscow State Technical University. VK Education graduate. VK Education mentor. Currently working in VK as Frontend Developer.
+Bachelor's degree graduate of Bauman Moscow State Technical University. VK Education graduate. VK Education mentor. Currently working in VK as Frontend Developer
 
 ## 💻 Skills and Tools
 
