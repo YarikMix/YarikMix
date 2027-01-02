@@ -14,8 +14,6 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 </p>
 </div>
 
-Bachelor's degree graduate of Bauman Moscow State Technical University. VK Education graduate. VK Education mentor. Currently working in VK as Frontend Developer
-
 ## 💻 Skills and Tools
 
 <img src="assets/skills/ts.svg" width="36" height="36" alt="TypeScript"> &nbsp; <img src="assets/skills/js.svg" width="36" height="36" alt="JavaScript"> &nbsp; <img src="assets/skills/react.svg" width="36" height="36" alt="React"> &nbsp; <img src="assets/skills/redux.svg" width="36" height="36" alt="Redux"> &nbsp; <img src="assets/skills/reactquery.svg" width="36" height="36" alt="React Query"> &nbsp; <img src="assets/skills/vite.svg" width="36" height="36" alt="Vite"> &nbsp; <img src="assets/skills/vitest.svg" width="36" height="36" alt="Vitest"> &nbsp; <img src="assets/skills/storybook.svg" width="36" height="36" alt="Storybook">
@@ -41,10 +39,13 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 **State & data**<br>
 <kbd><img src="assets/skills/redux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Redux</kbd>
+<kbd><img src="assets/skills/redux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Redux&nbsp;Toolkit</kbd>
+<kbd><img src="assets/skills/reduxsaga.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Redux&nbsp;Saga</kbd>
 <kbd><img src="assets/skills/zustand.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zustand</kbd>
 <kbd><img src="assets/skills/mobx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;MobX</kbd>
 <kbd><img src="assets/skills/reactquery.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;React&nbsp;Query</kbd>
 <kbd><img src="assets/skills/tanstack.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;TanStack</kbd>
+<kbd><img src="assets/skills/socketio.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Socket.IO</kbd>
 
 </details>
 
@@ -54,6 +55,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 **Runtime & frameworks**<br>
 <kbd><img src="assets/skills/nodejs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Node.js</kbd>
+<kbd><img src="assets/skills/bun.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bun</kbd>
 <kbd><img src="assets/skills/express.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Express</kbd>
 <kbd><img src="assets/skills/hono.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Hono</kbd>
 <kbd><img src="assets/skills/nestjs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;NestJS</kbd>
@@ -95,10 +97,14 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/rollupjs.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Rollup</kbd>
 <kbd><img src="assets/skills/tsdown.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;tsdown</kbd>
 
-**Packages & runtime**<br>
+**Package managers**<br>
 <kbd><img src="assets/skills/npm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;npm</kbd>
 <kbd><img src="assets/skills/yarn.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Yarn</kbd>
 <kbd><img src="assets/skills/bun.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bun</kbd>
+
+**Version managers**<br>
+<kbd><img src="assets/skills/nvm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;nvm</kbd>
+<kbd><img src="assets/skills/mise.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;mise</kbd>
 
 **Testing**<br>
 <kbd><img src="assets/skills/jest.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Jest</kbd>
@@ -107,11 +113,17 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/vitest.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vitest</kbd>
 <kbd><img src="assets/skills/cypress.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Cypress</kbd>
 <kbd><img src="assets/skills/playwright.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Playwright</kbd>
+<kbd><img src="assets/skills/wdio.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;WDIO</kbd>
 
 **Code quality**<br>
 <kbd><img src="assets/skills/eslint.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;ESLint</kbd>
 <kbd><img src="assets/skills/prettier.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Prettier</kbd>
 <kbd><img src="assets/skills/stylelint.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Stylelint</kbd>
+<kbd><img src="assets/skills/oxc.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Oxlint</kbd>
+<kbd><img src="assets/skills/oxc.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Oxfmt</kbd>
+<kbd><img src="assets/skills/husky.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Husky</kbd>
+<kbd><img src="assets/skills/lint-staged.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;lint-staged</kbd>
+<kbd><img src="assets/skills/lefthook.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Lefthook</kbd>
 
 </details>
 
@@ -120,14 +132,16 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <br>
 
 **Infrastructure**<br>
-<kbd><img src="assets/skills/ubuntu.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ubuntu</kbd>
 <kbd><img src="assets/skills/docker.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Docker</kbd>
-<kbd><img src="assets/skills/nginx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;NGINX</kbd>
+<kbd><img src="assets/skills/nginx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;nginx</kbd>
+<kbd><img src="assets/skills/caddy.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Caddy</kbd>
+<kbd><img src="assets/skills/openstack.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;OpenStack</kbd>
 <kbd><img src="assets/skills/ansible.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ansible</kbd>
 <kbd><img src="assets/skills/pulumi.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Pulumi</kbd>
 
 **CI/CD**<br>
 <kbd><img src="assets/skills/githubactions.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitHub&nbsp;Actions</kbd>
+<kbd><img src="assets/skills/gitlab.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitLab&nbsp;CI/CD</kbd>
 
 **Monitoring**<br>
 <kbd><img src="assets/skills/grafana.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Grafana</kbd>
@@ -135,6 +149,7 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 **Error tracking**<br>
 <kbd><img src="assets/skills/sentry.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Sentry</kbd>
+<a href="https://apptracer.ru/"><kbd><img src="assets/skills/tracer.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Tracer</kbd></a>
 
 </details>
 
@@ -151,6 +166,21 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/herdr.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Herdr</kbd>
 <kbd><img src="assets/skills/orca.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Orca</kbd>
 
+**SDD**<br>
+<kbd><img src="assets/skills/superpowers.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Superpowers</kbd>
+<kbd><img src="assets/skills/spec-kit.webp" width="24" height="24" align="absmiddle" alt="">&nbsp;Spec&nbsp;Kit</kbd>
+
+**Agent skills**<br>
+<kbd><img src="assets/skills/ponytail.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Ponytail</kbd>
+
+**MCP**<br>
+<kbd><img src="assets/skills/refero.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Refero</kbd>
+<kbd><img src="assets/skills/peekaboo.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Peekaboo</kbd>
+<kbd><img src="assets/skills/context7.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Context7</kbd>
+<kbd><img src="assets/skills/chromedevtools.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Chrome&nbsp;DevTools</kbd>
+<kbd><img src="assets/skills/safari.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Safari</kbd>
+<kbd><img src="assets/skills/appium.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Appium</kbd>
+
 </details>
 
 <details>
@@ -162,16 +192,44 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/github.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitHub</kbd>
 <kbd><img src="assets/skills/gitlab.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitLab</kbd>
 
-**Environment**<br>
+**Operating systems**<br>
+<kbd><img src="assets/skills/unix.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Unix</kbd>
 <kbd><img src="assets/skills/linux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Linux</kbd>
-<kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
+<kbd><img src="assets/skills/ubuntu.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ubuntu</kbd>
+<kbd><img src="assets/skills/windows.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Windows</kbd>
+<kbd><img src="assets/skills/apple-mono.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;macOS</kbd>
 
-**IDE**<br>
+**Shells**<br>
+<kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
+<kbd><img src="assets/skills/zsh.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zsh</kbd>
+
+**IDEs & Editors**<br>
 <kbd><img src="assets/skills/webstorm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;WebStorm</kbd>
+<kbd><img src="assets/skills/vscode.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;VS&nbsp;Code</kbd>
+<kbd><img src="assets/skills/sublime.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Sublime&nbsp;Text</kbd>
 
 **Design & API**<br>
 <kbd><img src="assets/skills/figma.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Figma</kbd>
 <kbd><img src="assets/skills/postman.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Postman</kbd>
+
+**Network debugging**<br>
+<kbd><img src="assets/skills/charles.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Charles&nbsp;Proxy</kbd>
+<kbd><img src="assets/skills/proxyman.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Proxyman</kbd>
+
+</details>
+
+<details>
+<summary><strong>Collaboration</strong></summary>
+<br>
+
+**Atlassian**<br>
+<kbd><img src="assets/skills/jira.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Jira</kbd>
+<kbd><img src="assets/skills/confluence.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Confluence</kbd>
+
+**Processes**<br>
+<kbd><img src="assets/skills/agile.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Agile</kbd>
+<kbd><img src="assets/skills/scrum.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Scrum</kbd>
+<kbd><img src="assets/skills/kanban.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Kanban</kbd>
 
 </details>
 
@@ -179,21 +237,22 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 **Currently focused on**<br>
 <kbd><img src="assets/skills/next.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Next.js</kbd>
+<kbd><img src="assets/skills/go.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Go</kbd>
 
 **Learning next**<br>
 <kbd><img src="assets/skills/vue.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vue</kbd>
 <kbd><img src="assets/skills/nuxt.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Nuxt</kbd>
-<kbd><img src="assets/skills/electron.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Electron</kbd>
 <kbd><img src="assets/skills/svelte.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Svelte</kbd>
-<kbd><img src="assets/skills/go.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Go</kbd>
+<kbd><img src="assets/skills/astro.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Astro</kbd>
+<kbd><img src="assets/skills/remix.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Remix</kbd>
 <kbd><img src="assets/skills/kubernetes.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Kubernetes</kbd>
 
 ## 📝 Projects
 
 ### <a href="assets/projects/younote.webp"><img align="right" width="23%" src="assets/projects/thumbs/younote.webp" alt="Open the full YouNote editor screenshot"></a> 📓 [YouNote](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)
 
-Four of us built this note editor<br>
-As one of two frontend developers, I worked on sharing and real-time invitations
+Our team built an online note-taking app<br>
+I was responsible for the entire frontend and design
 
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/sass.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Sass</kbd>
