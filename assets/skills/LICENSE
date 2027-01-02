@@ -110,6 +110,8 @@ SOFTWARE.
 
 ---
 
+https://github.com/devicons/devicon/blob/master/icons/ohmyzsh/ohmyzsh-original.svg
+ohmyzsh.png: Oh My Zsh mark rendered at 96 × 96 pixels on a dark background
 https://github.com/devicons/devicon/blob/master/icons/unix/unix-original.svg
 unix.svg: light blue mark on a dark background
 
@@ -275,6 +277,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
+
+https://iterm2.com/
+iterm2.png: iTerm2 3.7.10 application icon from iTerm2 App Icon for Release.icns, cropped to remove outer padding
 
 https://www.charlesproxy.com/
 charles.png: Charles Proxy application icon from charles.icns, used to identify the app

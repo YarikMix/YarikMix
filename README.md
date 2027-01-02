@@ -213,9 +213,11 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/windows.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Windows</kbd>
 <kbd><img src="assets/skills/apple-mono.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;macOS</kbd>
 
-**Shells**<br>
+**Terminal & shells**<br>
+<kbd><img src="assets/skills/iterm2.png" width="24" height="24" align="absmiddle" alt="">&nbsp;iTerm2</kbd>
 <kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
 <kbd><img src="assets/skills/zsh.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zsh</kbd>
+<kbd><img src="assets/skills/ohmyzsh.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Oh&nbsp;My&nbsp;Zsh</kbd>
 
 **IDEs & Editors**<br>
 <kbd><img src="assets/skills/webstorm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;WebStorm</kbd>
