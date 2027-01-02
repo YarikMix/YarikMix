@@ -194,7 +194,7 @@ As one of two frontend developers, I worked on sharing and real-time invitations
 
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/sass.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Sass</kbd>
-<kbd>ScReact</kbd>
+<a href="https://github.com/veglem/ScReact"><kbd>ScReact</kbd></a>
 
 ---
 
@@ -205,7 +205,7 @@ A browser extension that filters aggressive language and simplifies selected tex
 <kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</kbd>
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/vite.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Vite</kbd>
-<kbd>Manifest&nbsp;V3</kbd><br clear="right">
+<kbd><img src="assets/skills/crxjs.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;CRXJS</kbd><br clear="right">
 
 ---
 
