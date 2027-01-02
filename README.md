@@ -187,47 +187,45 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 
 ## 📝 Projects
 
+<a href="assets/projects/younote.webp"><img align="right" width="23%" src="assets/projects/thumbs/younote.webp" alt="Open the full YouNote editor screenshot"></a>
+
 ### [YouNote](https://github.com/frontend-park-mail-ru/2024_1_scratch_senior_devs)
 
 Four of us built this collaborative note editor<br>
-As one of two frontend developers, I worked on note sharing and real-time invitations
+As one of two frontend developers, I worked on sharing and live invitations
 
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/sass.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Sass</kbd>
 <kbd>ScReact</kbd>
 
-![YouNote editor with a sidebar of tagged notes and a diagram embedded in a class note](assets/projects/younote.webp)
-
 ---
+
+<a href="assets/projects/purify.webp"><img align="right" width="23%" src="assets/projects/thumbs/purify.webp" alt="Open the full Purify extension screenshot"></a>
 
 ### [Purify](https://github.com/YarikMix/Purify)
 
-A browser extension that detects and replaces aggressive language on web pages<br>
-It can also simplify selected text
+A browser extension that filters aggressive language and simplifies selected text
 
 <kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</kbd>
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/vite.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Vite</kbd>
 <kbd>Manifest&nbsp;V3</kbd>
 
-<p align="center">
-  <img src="assets/projects/purify.webp" width="300" alt="Purify popup showing filter settings and a breakdown of aggressive language on a page">
-</p>
-
 ---
+
+<a href="assets/projects/university.webp"><img align="right" width="23%" src="assets/projects/thumbs/university.webp" alt="Open the full class approval screen"></a>
 
 ### [Electronic University](https://github.com/YarikMix/university)
 
-A scheduling tool for BMSTU student groups<br>
-Administrators can check room availability and approve or reject proposed classes
+BMSTU administrators can check room availability and approve proposed classes
 
 <kbd><img src="assets/skills/reactquery.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React&nbsp;Query</kbd>
 <kbd><img src="assets/skills/djangorestframework.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Django&nbsp;REST&nbsp;Framework</kbd>
 <kbd><img src="assets/skills/postgres.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd>
 
-![Class requests with room assignments, status filters and approval controls](assets/projects/university.webp)
-
 ---
+
+<a href="assets/projects/life-moments.webp"><img align="right" width="23%" src="assets/projects/thumbs/life-moments.webp" alt="Open the full Life Moments feed screenshot"></a>
 
 ### [Life Moments](https://github.com/YarikMix/life-moments)
 
@@ -237,9 +235,9 @@ A social feed with tagged photo posts, comments and follow suggestions
 <kbd><img src="assets/skills/redux.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Redux&nbsp;Saga</kbd>
 <kbd><img src="assets/skills/djangorestframework.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Django&nbsp;REST&nbsp;Framework</kbd>
 
-![Life Moments feed with a tagged photo, a comment and suggested accounts](assets/projects/life-moments.webp)
-
 ---
+
+<a href="assets/projects/agency.webp"><img align="right" width="23%" src="assets/projects/thumbs/agency.webp" alt="Open the full property catalog screenshot"></a>
 
 ### [Real Estate Agency](https://github.com/YarikMix/agency)
 
@@ -248,8 +246,6 @@ Agents can filter listings by room count, track deals and manage documents
 <kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</kbd>
 <kbd><img src="assets/skills/redux.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Redux&nbsp;Toolkit</kbd>
 <kbd><img src="assets/skills/postgres.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd>
-
-![Apartment listings with a room filter, photos, prices and floor areas](assets/projects/agency.webp)
 
 ## 📝👨‍🎓&nbsp;Education
 
