@@ -47,10 +47,6 @@ https://github.com/jdx/mise/blob/main/docs/public/logo-dark.svg
 mise.svg: white mark on a dark background
 https://github.com/DietrichGebert/ponytail/blob/main/assets/codex-icon.png
 ponytail.png: transparent side padding added to preserve the aspect ratio
-https://github.com/blader/humanizer/blob/main/.codex-plugin/logo.png
-humanizer.png: Humanizer plugin logo resized to 128 × 128 pixels
-https://github.com/ilyautov/humanizer-ru/blob/main/assets/icon-128.png
-humanizer-ru.png: Humanizer-RU icon
 https://github.com/obra/superpowers/blob/main/assets/superpowers-small.svg
 superpowers.svg: white mark on a dark background
 https://github.com/github/spec-kit/blob/main/media/logo_small.webp
@@ -61,8 +57,6 @@ MIT License
 Copyright (c) 2020 Drew Powers
 Copyright (c) 2025-2027 Jeff Dickey
 Copyright (c) 2026 DietrichGebert
-Copyright (c) 2025 Siqi Chen
-Copyright (c) 2026 Ilya Utov
 Copyright (c) 2025 Jesse Vincent
 Copyright GitHub, Inc.
 
@@ -118,8 +112,6 @@ SOFTWARE.
 
 https://github.com/devicons/devicon/blob/master/icons/ohmyzsh/ohmyzsh-original.svg
 ohmyzsh.png: Oh My Zsh mark rendered at 96 × 96 pixels on a dark background
-https://github.com/devicons/devicon/blob/master/icons/unix/unix-original.svg
-unix.svg: light blue mark on a dark background
 
 The MIT License (MIT)
 
