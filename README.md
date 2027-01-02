@@ -179,8 +179,8 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/unix.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Unix</kbd>
 <kbd><img src="assets/skills/linux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Linux</kbd>
 <kbd><img src="assets/skills/ubuntu.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ubuntu</kbd>
-<kbd><img src="assets/skills/macos.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;macOS</kbd>
 <kbd><img src="assets/skills/windows.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Windows</kbd>
+<kbd><img src="assets/skills/apple.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;macOS</kbd>
 
 **Shells**<br>
 <kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
