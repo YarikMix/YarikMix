@@ -186,8 +186,8 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 
 **Agent skills**<br>
 <kbd><img src="assets/skills/ponytail.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Ponytail</kbd>
-<kbd>Humanizer</kbd>
-<kbd>Humanizer-RU</kbd>
+<kbd><img src="assets/skills/badge-height.svg" width="1" height="24" align="absmiddle" alt="">Humanizer</kbd>
+<kbd><img src="assets/skills/badge-height.svg" width="1" height="24" align="absmiddle" alt="">Humanizer-RU</kbd>
 
 **MCP**<br>
 <kbd><img src="assets/skills/refero.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Refero</kbd>
@@ -209,7 +209,7 @@ Hi there&nbsp<img src="assets/hi.gif" height="32" alt=""/>
 <kbd><img src="assets/skills/gitlab.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitLab</kbd>
 
 **Operating systems**<br>
-<kbd>Unix</kbd>
+<kbd><img src="assets/skills/badge-height.svg" width="1" height="24" align="absmiddle" alt="">Unix</kbd>
 <kbd><img src="assets/skills/linux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Linux</kbd>
 <kbd><img src="assets/skills/ubuntu.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ubuntu</kbd>
 <kbd><img src="assets/skills/windows.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Windows</kbd>
