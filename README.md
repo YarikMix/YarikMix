@@ -121,9 +121,14 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/docker.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Docker</kbd>
 <kbd><img src="assets/skills/nginx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;NGINX</kbd>
 <kbd><img src="assets/skills/ansible.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Ansible</kbd>
+<kbd><img src="assets/skills/pulumi.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Pulumi</kbd>
 
 **CI/CD**<br>
 <kbd><img src="assets/skills/githubactions.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;GitHub&nbsp;Actions</kbd>
+
+**Monitoring**<br>
+<kbd><img src="assets/skills/grafana.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Grafana</kbd>
+<kbd><img src="assets/skills/prometheus.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Prometheus</kbd>
 
 **Error tracking**<br>
 <kbd><img src="assets/skills/sentry.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Sentry</kbd>
@@ -157,6 +162,8 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 **Environment**<br>
 <kbd><img src="assets/skills/linux.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Linux</kbd>
 <kbd><img src="assets/skills/bash.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Bash</kbd>
+
+**IDE**<br>
 <kbd><img src="assets/skills/webstorm.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;WebStorm</kbd>
 
 **Design & API**<br>
@@ -172,9 +179,6 @@ Bachelor's degree graduate of Bauman Moscow State Technical University. VK Educa
 <kbd><img src="assets/skills/zustand.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Zustand</kbd>
 <kbd><img src="assets/skills/mobx.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;MobX</kbd>
 <kbd><img src="assets/skills/terraform.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Terraform</kbd>
-<kbd><img src="assets/skills/grafana.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Grafana</kbd>
-<kbd><img src="assets/skills/prometheus.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Prometheus</kbd>
-<kbd><img src="assets/skills/alertmanager.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Alertmanager</kbd>
 
 **Learning next**<br>
 <kbd><img src="assets/skills/vue.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Vue</kbd>
@@ -195,7 +199,7 @@ As one of two frontend developers, I worked on sharing and real-time invitations
 <kbd><img src="assets/skills/ts.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;TypeScript</kbd>
 <kbd><img src="assets/skills/sass.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Sass</kbd>
 <kbd><img src="assets/skills/webpack.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;webpack</kbd>
-<a href="https://github.com/veglem/ScReact"><kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;ScReact</kbd></a>
+<a href="https://github.com/veglem/ScReact"><kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;ScReact</kbd></a><br clear="right">
 
 ---
 
@@ -216,7 +220,7 @@ BMSTU administrators can check room availability and approve proposed classes
 
 <kbd><img src="assets/skills/reactquery.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React&nbsp;Query</kbd>
 <kbd><img src="assets/skills/djangorestframework.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Django&nbsp;REST&nbsp;Framework</kbd>
-<kbd><img src="assets/skills/postgres.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd>
+<kbd><img src="assets/skills/postgres.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd><br clear="right">
 
 ---
 
@@ -226,7 +230,7 @@ A social feed with tagged photo posts, comments and follow suggestions
 
 <kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</kbd>
 <kbd><img src="assets/skills/redux.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Redux&nbsp;Saga</kbd>
-<kbd><img src="assets/skills/djangorestframework.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Django&nbsp;REST&nbsp;Framework</kbd>
+<kbd><img src="assets/skills/djangorestframework.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Django&nbsp;REST&nbsp;Framework</kbd><br clear="right">
 
 ---
 
@@ -236,7 +240,7 @@ Agents can filter listings by room count, track deals and manage documents
 
 <kbd><img src="assets/skills/react.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;React</kbd>
 <kbd><img src="assets/skills/redux.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Redux&nbsp;Toolkit</kbd>
-<kbd><img src="assets/skills/postgres.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd>
+<kbd><img src="assets/skills/postgres.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd><br clear="right">
 
 ## 📝👨‍🎓&nbsp;Education
 
